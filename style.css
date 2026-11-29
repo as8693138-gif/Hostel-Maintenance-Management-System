@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+       background: #a26f4e;
+    color: #071319;
+}
+
+header {
+    background: #835740;
+    color: #091c2b;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #8f5b37;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(5, 22, 32);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #aa743a;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+section {
+    background: rgb(116, 88, 54);
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #030b19;
+    margin-bottom: 20px;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #eeeae9;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.card h3 {
+    font-size: 17px;
+}
+
+.card p {
+    color: #0b121d;
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+input, select, textarea {
+    padding: 12px;
+    border: 1px solid #d17b7b;
+    border-radius: 6px;
+    width: 100%;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button {
+    background: #a26724;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #20642b;
+}
+
+#message {
+    margin-top: 15px;
+    color: rgb(16, 42, 16);
+    font-weight: bold;
+}
+
+.complaint-card {
+    border: 1px solid #ddd;
+    padding: 18px;
+    border-radius: 8px;
+    margin-top: 15px;
+    background: #caa678;
+}
+
+.complaint-card h3 {
+    color: #2b1a0dbc;
+    margin-bottom: 10px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.low {
+    background: #88921c;
+    color: #d0cb2c;
+}
+
+.medium {
+    background: #dcab48;
+    color: #19110c;
+}
+
+.emergency {
+    background: #dd081e;
+    color: #991b1b;
+}
+
+.registered {
+    background: #835a1c;
+    color: #c7a787;
+}
+
+.assigned {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.in-progress {
+    background: #ede9fe;
+    color: #914a40;
+}
+
+.resolved {
+    background: #eeb34f;
+    color: #26140e;
+}
+
+.pipeline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 12px 0;
+}
+
+.pipeline span {
+    padding: 6px 9px;
+    border-radius: 5px;
+    background: #af632d;
+    font-size: 12px;
+}
+
+.pipeline .active {
+    background: #c47f55;
+    color: rgb(28, 17, 17);
+}
+
+.status-btn {
+    background: #7f4b02;
+}
+
+footer {
+    background: #825013;
+    color: rgb(236, 234, 234);
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+ 
+@media(max-width: 600px) {
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}

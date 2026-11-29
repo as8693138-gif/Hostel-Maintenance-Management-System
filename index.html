@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Maintenance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Hostel Maintenance System</h1>
+    <p>Report and Track Your Hostel Complaints</p>
+</header>
+
+<nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#complaint">Submit Complaint</a>
+    <a href="#tracking">Track Complaints</a>
+</nav>
+
+<main>
+
+    <!-- Student Dashboard -->
+    <section id="dashboard">
+        <h2>Student Dashboard</h2>
+
+        <div class="dashboard-cards">
+            <div class="card">
+                <h3>Total Complaints</h3>
+                <p id="total">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending Complaints</h3>
+                <p id="pending">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Resolved Complaints</h3>
+                <p id="resolved">0</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Complaint Form -->
+    <section id="complaint">
+        <h2>Submit a Complaint</h2>
+
+        <form id="complaintForm">
+
+            <label>Student Name</label>
+            <input type="text" id="studentName"
+                   placeholder="Enter your name" required>
+
+            <label>Room Number</label>
+            <input type="text" id="roomNumber"
+                   placeholder="Enter room number" required>
+
+            <label>Complaint Category</label>
+            <select id="category" required>
+                <option value="">Select Category</option>
+                <option>Electrical</option>
+                <option>Plumbing</option>
+                <option>Furniture</option>
+                <option>Wi-Fi</option>
+            </select>
+
+            <label>Issue Description</label>
+            <textarea id="description"
+                      placeholder="Describe your issue"
+                      required></textarea>
+
+            <label>Urgency Level</label>
+            <select id="urgency" required>
+                <option value="">Select Urgency</option>
+                <option>Low</option>
+                <option>Medium</option>
+                <option>Emergency</option>
+            </select>
+
+            <button type="submit">Submit Complaint</button>
+
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <!-- Complaint Tracking -->
+    <section id="tracking">
+        <h2>My Complaints</h2>
+
+        <label>Search by Student Name</label>
+        <input type="text" id="search"
+               placeholder="Enter your name">
+
+        <div id="complaintList"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Hostel Maintenance Management System</p>
+    <p>College Project 2026</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
